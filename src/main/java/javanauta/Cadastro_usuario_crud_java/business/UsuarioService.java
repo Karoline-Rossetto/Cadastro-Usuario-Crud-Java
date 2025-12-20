@@ -2,15 +2,16 @@ package javanauta.Cadastro_usuario_crud_java.business;
 
 import javanauta.Cadastro_usuario_crud_java.infrastructure.entitys.Usuario;
 import javanauta.Cadastro_usuario_crud_java.infrastructure.repository.UsuarioRepository;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 @Service
 public class UsuarioService {
+    @Autowired
+    private UsuarioRepository repository;
 
-    private final UsuarioRepository repository;
+    public UsuarioService(){
 
-    public UsuarioService(UsuarioRepository repository){
-        this.repository = repository;
     }
 
     public void salvarUsuario(Usuario usuario){
